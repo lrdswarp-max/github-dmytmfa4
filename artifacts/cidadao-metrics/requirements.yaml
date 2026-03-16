@@ -1,0 +1,15 @@
+packages:
+  "date-fns": "Human-readable date formatting and manipulation"
+  "recharts": "Dashboard analytics charts and data visualization"
+  "lucide-react": "Icons for the dashboard"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility function to efficiently merge Tailwind CSS classes"
+
+images:
+  - path: "artifacts/cidadao-metrics/public/images/login-bg.png"
+    description: "Abstract geometric background in deep navy blue and bright blue, premium institutional corporate style, subtle gradients, clean composition"
+    aspect_ratio: "16:9"
+
+notes:
+  - "The app uses a mock data fallback when VITE_USE_MOCK_DATA is true. Data is generated in src/data/mockData.ts."
+  - "Since Supabase is not connected yet, auth uses a simple localStorage mock in Login and ProtectedRoute."
